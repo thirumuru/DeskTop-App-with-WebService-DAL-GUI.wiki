@@ -1,7 +1,7 @@
 # Desktop Application with Webservice DAL GUI
 
 ## Webservice
-Create a webservice project to access the SQL server details.Update the code as follows.
+First we have to create a webservice project to access the SQL server details.Update the code as follows.
 
 **Web.config**
 
@@ -39,8 +39,7 @@ add the below code in service.asmx code behind file.
     `}`
 
 Run the application and get the URL of the localhost.
-
-2.jpg
+C:\Users\SONY\Desktop\github\2.jpg
 
 ## Data Access Layer 
 Download the attached source code for the files mentioned in this page.
